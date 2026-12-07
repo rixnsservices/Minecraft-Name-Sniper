@@ -1,0 +1,9 @@
+{
+    "target_username": "Example",
+    "interval": 120,
+    "interval_unit": "seconds",
+    "preferences": {
+        "color": true,
+        "show_logo": true
+    }
+}
